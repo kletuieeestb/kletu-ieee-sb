@@ -6,11 +6,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ieeestbhubli.kletech.ac.in/events</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ieeestbhubli.kletech.ac.in/societies</loc>
+    <loc>https://ieeestbhubli.kletech.ac.in/achievements</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -18,7 +14,11 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ieeestbhubli.kletech.ac.in/achievements</loc>
+    <loc>https://ieeestbhubli.kletech.ac.in/affinity-office-bearers</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ieeestbhubli.kletech.ac.in/events</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -26,7 +26,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ieeestbhubli.kletech.ac.in/stb-office-bearers</loc>
+    <loc>https://ieeestbhubli.kletech.ac.in/societies</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -34,7 +34,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ieeestbhubli.kletech.ac.in/affinity-office-bearers</loc>
+    <loc>https://ieeestbhubli.kletech.ac.in/stb-office-bearers</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ieeestbhubli.kletech.ac.in/events/title</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>
