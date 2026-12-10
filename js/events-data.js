@@ -16,17 +16,7 @@
   'use strict';
 
   var EVENTS = [
-    {
-      slug: 'title',
-      title: 'Title',
-      date: '2026-12-10',
-      image: 'https://res.cloudinary.com/zjrsghig/image/upload/v1796923041/ieee-cms/banner/title-banner-9a1273e3.webp',
-      description: 'Life is essentially a group project where nobody knows the deadline, everyone pretends to understand the problem statement, and somehow the person doing the least ends up giving the final presentation. Life is essentially a group project where nobody knows the deadline, everyone pretends to understand the problem statement, and somehow the person doing the least ends up giving the final presentati',
-      category: 'Workshop',
-      society: 'Student Branch',
-      priority: 0,
-      slider: true
-    }
+
   ];
 
   EVENTS.forEach(function (ev) {
