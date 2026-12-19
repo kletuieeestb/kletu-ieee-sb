@@ -16,7 +16,17 @@
   'use strict';
 
   var EVENTS = [
-
+    {
+      slug: 'title-title-title-title',
+      title: 'Title Title Title Title',
+      date: '2026-12-19',
+      image: 'https://res.cloudinary.com/zjrsghig/image/upload/v1797705884/ieee-cms/banner/title-title-title-title-banner-7adeea7e.webp',
+      description: 'Title Summary Title Summary Title Summary Title Summary Title Summary',
+      category: 'Meetup',
+      society: 'Student Branch',
+      priority: 0,
+      slider: true
+    }
   ];
 
   EVENTS.forEach(function (ev) {
