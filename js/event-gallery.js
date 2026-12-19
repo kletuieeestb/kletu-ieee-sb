@@ -25,7 +25,9 @@
     var slides = Array.prototype.slice.call(
       track.querySelectorAll('.event-gallery__slide')
     );
-    if (slides.length < 2) return;
+    // One photo still gets a frame (the CMS renders it as a gallery); there
+    // are no controls to wire up, but the track and viewer still work.
+    if (slides.length === 0) return;
 
     var dots = Array.prototype.slice.call(root.querySelectorAll('[data-gallery-dot]'));
     var counter = root.querySelector('[data-gallery-count]');
