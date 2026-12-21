@@ -16,17 +16,7 @@
   'use strict';
 
   var EVENTS = [
-    {
-      slug: 'winners-outstanding-student-branch-of-the-year-2026',
-      title: '🏆Winners - Outstanding Student Branch of the year 2026',
-      date: '2026-12-21',
-      image: 'https://res.cloudinary.com/zjrsghig/image/upload/v1797802015/ieee-cms/banner/title-banner-85952807.webp',
-      description: 'We, KLETech IEEE Student Branch (STB 62711) were awarded with The Prestigious Outstanding Student Branch of the year 2026 Award, by IEEE India Council, at Chennai....',
-      category: 'Achievement',
-      society: 'Student Branch',
-      priority: 0,
-      slider: true
-    }
+
   ];
 
   EVENTS.forEach(function (ev) {
